@@ -1,0 +1,21 @@
+pub mod common;
+pub mod devanagari;
+pub mod tamil;
+pub mod bengali;
+pub mod telugu;
+pub mod malayalam;
+pub mod kannada;
+pub mod gujarati;
+pub mod gurmukhi;
+pub mod oriya;
+
+pub use common::Normalizer;
+pub use devanagari::DevanagariNormalizer;
+pub use tamil::TamilNormalizer;
+pub use bengali::BengaliNormalizer;
+pub use telugu::TeluguNormalizer;
+pub use malayalam::MalayalamNormalizer;
+pub use kannada::KannadaNormalizer;
+pub use gujarati::GujaratiNormalizer;
+pub use gurmukhi::GurmukhiNormalizer;
+pub use oriya::OriyaNormalizer;

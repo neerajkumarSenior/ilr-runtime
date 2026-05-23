@@ -1,0 +1,10 @@
+[package]
+name = "ilr-scheduler"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ilr-core = { path = "../ilr-core" }
+sha2 = { workspace = true }
+parking_lot = { workspace = true }
+thiserror = { workspace = true }
